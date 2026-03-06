@@ -1,0 +1,30 @@
+# AutoKit Configuration
+# Change these values — never touch the code files
+
+file_organizer:
+  path: "C:/Users/ksowm/Downloads"
+  extensions:
+    Images:    [".jpg", ".jpeg", ".png", ".gif", ".webp", ".svg"]
+    Docs: [".pdf", ".docx", ".txt", ".xlsx", ".csv", ".xls", ".pptx", ".xml", ".wsdl"]
+    Videos:    [".mp4", ".mov", ".avi", ".mkv"]
+    Audio:     [".mp3", ".wav", ".flac"]
+    Archives:  [".zip", ".rar", ".tar", ".gz", ".msi", ".exe"]
+    Code:      [".py", ".js", ".html", ".css", ".json"]
+    SQL_files:       [".sql"]
+    Juputer_Notebooks: [".ipynb"]
+    Models:    [".pkl", ".h5", ".joblib"]
+    PowerBI:   [".pbix"]
+
+file_watcher:
+  path: "C:/Users/ksowm/Downloads"
+  interval: 5
+
+system_monitor:
+  interval: 10
+  cpu_threshold: 80
+  ram_threshold: 85
+  output_csv: "logs/system_stats.csv"
+
+report_generator:
+  input_csv:  "logs/system_stats.csv"
+  output_dir: "reports"
