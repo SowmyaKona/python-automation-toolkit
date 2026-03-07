@@ -1,21 +1,17 @@
 # Python Automation Toolkit
-
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 A CLI-based automation toolkit built with pure Python.
 Organizes files automatically, monitors system performance in the background, and generates formatted Excel reports — all from one command line interface.
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 ## Status
 Complete — All 4 tools built and working
-
-
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 ## Why This Project
 - **Downloads folder overflowing?** → File Organizer sorts everything in seconds
 - **Tired of manually organizing every download?** → File Watcher does it automatically the moment a file appears
 - **Computer running slow but don't know why?** → System Monitor tracks CPU and RAM in background and alerts you when something spikes
 - **Want to know your system's performance over time?** → Report Generator turns raw data into a clean Excel report
-
 - Built to demonstrate core Python depth — OOP, threading, event-driven design, and config-driven architecture.
-
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 ## How It Works
 ### Architecture
@@ -32,7 +28,6 @@ You type a command
 - **Tools** → `tools/` — 4 tool classes, each does exactly one job
 - **Core** → `core/` — shared logger, abstract base class, config loader
 - **Config** → `config.yaml` — all settings live here, zero hardcoded values in code
-
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 ## The 4 Tools
 ### 1. File Organizer
@@ -69,7 +64,6 @@ Generates a formatted Excel file with two sheets — Summary and Raw Data.
 ```
 python main.py report
 ```
-
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 ## Project Structure
 ```
@@ -99,7 +93,6 @@ python_automation_toolkit/
 - **CSV handling** — Python's built-in `csv` module reads and writes system stats
 - **Excel generation** — `openpyxl` builds formatted reports with headers, colors, and multiple sheets
 - **Rotating logs** — `RotatingFileHandler` keeps log files under 1MB automatically
-
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 ## How to Run
 **Install dependencies:**
@@ -126,7 +119,6 @@ python main.py monitor --interval 10
 ```
 python main.py report
 ```
-
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 ## Tech Stack
 - Python 3.11
