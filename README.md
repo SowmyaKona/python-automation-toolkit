@@ -1,17 +1,14 @@
 # Python Automation Toolkit
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-
 A CLI-based automation toolkit built with pure Python.
 Organizes files automatically, monitors system performance in the background, and generates formatted Excel reports — all from one command line interface.
-
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 ## Status
 Complete — All 4 tools built and working
 
 
 ## Why This Project
-
 - **Downloads folder overflowing?** → File Organizer sorts everything in seconds
 - **Tired of manually organizing every download?** → File Watcher does it automatically the moment a file appears
 - **Computer running slow but don't know why?** → System Monitor tracks CPU and RAM in background and alerts you when something spikes
@@ -21,7 +18,6 @@ Complete — All 4 tools built and working
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 ## How It Works
-
 ### Architecture
 ```
 You type a command
@@ -32,16 +28,13 @@ You type a command
 ```
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 ### 4 Layers
-
 - **CLI** → `main.py` — reads your command and routes to the correct tool
 - **Tools** → `tools/` — 4 tool classes, each does exactly one job
 - **Core** → `core/` — shared logger, abstract base class, config loader
 - **Config** → `config.yaml` — all settings live here, zero hardcoded values in code
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-
 ## The 4 Tools
-
 ### 1. File Organizer
 Scans a folder and sorts every file into subfolders based on extension.
 - `.pdf`, `.docx`, `.csv` → `Documents/`
@@ -78,7 +71,6 @@ python main.py report
 ```
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-
 ## Project Structure
 ```
 python_automation_toolkit/
@@ -97,7 +89,6 @@ python_automation_toolkit/
 ```
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 ## Key Python Concepts Used
-
 - **OOP + Inheritance** — `BaseTool` is the base class. All 4 tools inherit logger, config, and error handling automatically
 - **Abstract Base Class** — `BaseTool(ABC)` forces every tool to implement `run()` or Python throws an error
 - **Threading** — `SystemMonitor` runs its polling loop in a background thread — silent while you work
@@ -111,7 +102,6 @@ python_automation_toolkit/
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 ## How to Run
-
 **Install dependencies:**
 ```
 pip install -r requirements.txt
@@ -138,7 +128,6 @@ python main.py report
 ```
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-
 ## Tech Stack
 - Python 3.11
 - watchdog — file system event monitoring
