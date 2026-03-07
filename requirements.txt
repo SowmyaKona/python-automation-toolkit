@@ -1,2 +1,4 @@
 watchdog
 pyyaml
+psutil
+openpyxl
